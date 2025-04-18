@@ -1,4 +1,4 @@
-# **Project Proposal: Real-Life Jump Jump**
+# **Project Proposal: Real-Life Jump And Jump**
 
 **🕹 Overview**
 
