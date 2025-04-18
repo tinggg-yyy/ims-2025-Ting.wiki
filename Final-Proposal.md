@@ -35,5 +35,3 @@ The jumping action is triggered by **analyzing the ratio between head-to-ankle a
 •	Pose detection can be shaky with fast motion or poor lighting
 
 •	Squat depth detection needs fine-tuning for players with different body types
-
-•	Limited to only one large screen and one phone – interaction design must be minimal but effective
