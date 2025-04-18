@@ -8,17 +8,6 @@ The jumping action is triggered by **analyzing the ratio between head-to-ankle a
 
 ---
 
-**📌 Progress**
-
-•	✅ Week 1: Learned PoseNet, tested basic body detection in p5.js
-
-•	✅ Week 2: Set up fullscreen display, tested ML-based jumping detection
-
-•	✅ Week 3: Designed squatting detection using body ratios
-
-•	✅ UI on phone allows character selection and name input
-
----
 
 **🗓 Plans**
 
