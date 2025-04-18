@@ -1,4 +1,4 @@
-### Week 1 – Understanding Sketches & GitHub Basics**
+### Week 1 – Understanding Sketches & GitHub Basics
 We learned how to properly comment and analyze p5.js sketches, then made small modifications to deepen our understanding. We also got familiar with GitHub operations such as cloning, uploading, and setting up our own repositories, laying the groundwork for version control.
 
 Week1HW: [Week01](Week01)
