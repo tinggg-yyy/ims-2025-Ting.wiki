@@ -2,7 +2,7 @@
 
 **🕹 Overview**
 
-This project is an interactive full-body game inspired by *WeChat Jump Jump*. Players stand in front of a large screen and control a character’s jumping actions using real body movements. The jumping mechanism is detected via a top camera and analyzed through **ml5.js PoseNet**, while a **mobile phone** acts as a second screen for UI input (e.g. selecting characters, entering names, viewing scores).
+This project is an interactive full-body game inspired by *[WeChat Jump Jump](https://www.cnet.com/tech/mobile/nike-mcdonalds-endorse-viral-chinese-jumping-game-tiao-yi-tiao-on-tecents-wechat/)*. Players stand in front of a large screen and control a character’s jumping actions using real body movements. The jumping mechanism is detected via a top camera and analyzed through **ml5.js PoseNet**, while a **mobile phone** acts as a second screen for UI input (e.g. selecting characters, entering names, viewing scores).
 
 The jumping action is triggered by **analyzing the ratio between head-to-ankle and hip-to-ankle distance**. When the ratio becomes smaller (i.e. the user squats), and a fast upward motion is detected, the character jumps. How long you squat determines how far you jump.
 
