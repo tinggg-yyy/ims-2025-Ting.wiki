@@ -24,7 +24,7 @@ Using ml5 bodypose to measure the squatting and make the character jump!
 
 **Next Step:** 
 
-1. Add Game Start Page
+1. Add Game Start Page with HandPose
 
 2. Replace the Charging Bar surface with Sound effects 
 
