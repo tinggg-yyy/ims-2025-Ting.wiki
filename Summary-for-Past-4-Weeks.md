@@ -17,8 +17,9 @@ Week3HW: [Week03](Week03)
 I had the chance to showcase my sketch on the hallway’s large screen, which was a powerful and eye-opening experience. We also explored MoSalon and p5VideoKit, gaining insight into multi-screen coordination and audiovisual interactions.
 
 ### Week 5 - Final Project Start!
-Made the basic structure of final project.
-Using ml5 bodypose to measure the squatting and make the character jump
+Made the basic function/structure of Final Project.
+Using ml5 bodypose to measure the squatting and make the character jump!
+
 [First Draft Demo](https://editor.p5js.org/Tinggg/sketches/EI4bQUvxs)
 
-Next Step: 1. polish the ui image and the game image 2. adjust the jump power
+Next Step: 1. Polish the UI surface and the Game Surface2. Adjust the jump power
