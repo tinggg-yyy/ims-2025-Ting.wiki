@@ -22,4 +22,4 @@ Using ml5 bodypose to measure the squatting and make the character jump!
 
 [First Draft Demo](https://editor.p5js.org/Tinggg/sketches/EI4bQUvxs)
 
-Next Step: 1. Polish the UI surface and the Game Surface2. Adjust the jump power
+Next Step: 1. Replace the charging bar surface with Sound effects 2. Polish the UI surface and the Game Surface 3. Adjust the jump power
