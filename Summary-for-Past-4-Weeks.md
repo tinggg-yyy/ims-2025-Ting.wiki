@@ -24,8 +24,10 @@ Using ml5 bodypose to measure the squatting and make the character jump!
 
 **Next Step:** 
 
-1. Replace the charging bar surface with Sound effects 
+1. Add Game Start Page
 
-2. Polish the UI surface and the Game Surface 
+2. Replace the Charging Bar surface with Sound effects 
 
-3. Adjust the jump power
+3. Polish the UI surface and the Game Surface 
+
+4. Adjust the Jump Power
