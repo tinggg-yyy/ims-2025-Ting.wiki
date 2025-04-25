@@ -30,4 +30,4 @@ Using ml5 bodypose to measure the squatting and make the character jump!
 
 3. Polish the UI surface and the Game Surface 
 
-4. Adjust the Jump Power
+4. Adjust the Jump Power/ Squat pose calculation
