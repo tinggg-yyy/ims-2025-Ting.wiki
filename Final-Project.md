@@ -7,7 +7,7 @@ This project is an interactive full-body game inspired by *WeChat Jump and Jump*
 
 **How It Works**
 
-- 📷 A top-down camera captures the player’s pose in real time.
+- 📷 A top-down camera captures the player’s full-body pose in real time.
 - 🧠 The system uses **ml5.js PoseNet** to detect body positions.
 - 🦵 The game monitors the **hip-to-ankle distance**:
     - When this distance **shortens** (the player squats), the system prepares a jump.
@@ -17,4 +17,6 @@ This project is an interactive full-body game inspired by *WeChat Jump and Jump*
 **Experience**
 
 Players use their whole body to interact, making the game physically engaging and fun to watch.
+
+
 Link to the Sketch: https://editor.p5js.org/Tinggg/sketches/qqxXdnCim
