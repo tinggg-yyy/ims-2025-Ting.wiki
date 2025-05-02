@@ -19,4 +19,4 @@ This project is an interactive full-body game inspired by *WeChat Jump and Jump*
 Players use their whole body to interact, making the game physically engaging and fun to watch.
 
 
-Link to the Sketch: https://editor.p5js.org/Tinggg/sketches/qqxXdnCim
+**Link to the Sketch:** https://editor.p5js.org/Tinggg/sketches/qqxXdnCim
